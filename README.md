@@ -1,16 +1,25 @@
-## Hi there 👋
+# Sup, I'm Sweeney9383
 
-<!--
-**Sweeney9383/Sweeney9383** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Machine learning engineer · Finnish, Vietnamese & a bit of French
 
-Here are some ideas to get you started:
+> Full-stack developer | Python & pandas. Exploring Java. Enjoys open source. 💡
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Which languages do you speak?**
+Learning Hebrew.
+
+**Any fun fact?**
+I enjoy reading other people's dotfiles.
+
+**What do you do?**
+I'm a machine learning engineer. Building one commit at a time. Based in Gdansk Poland.
+
+**What do you work with?**
+Python & SQL, Java, Perl, Kotlin & Android, C++, Bash.
+
+**What are you working on right now?**
+Learning Lua and C++; Exploring automation.
+
+**What are you interested in?**
+Mostly CLI design and type systems.
+
+_That's all for now — have a great day._
